@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Bosh sahifa | FizMat</title>
+  <link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dist/aos/aos.css"/>
+  <link rel="stylesheet" href="./dist/output.css"/>
+</head>
+<body class="font-Manrope">
+  <div class="relative flex min-h-screen flex-col overflow-hidden bg-ink text-snow font-sans">
+    <div class="top-spn"></div>
+    <div class="down-spn"></div>
+
+    <header class="relative z-10 bg-transparent px-6 md:px-10">
+      <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between py-4">
+        <a href="index.html" class="flex items-center space-x-3">
+          <div class="h-9 w-9"><img class="h-full w-full object-cover" src="./img/logo.png" alt="logo"></div>
+          <p class="text-2xl font-extrabold text-white">FizMat</p>
+        </a>
+        <button id="menu-btn" type="button" aria-label="Menyu" aria-expanded="false" class="rounded-xl border border-white/10 bg-white/5 p-2.5 md:hidden">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#eef2ff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav id="menu" class="mt-3 hidden w-full flex-col gap-1 rounded-2xl border border-white/10 bg-white/5 p-1.5 md:mt-0 md:flex md:w-auto md:flex-row md:items-center md:rounded-full">
+          <a href="index.html" class="nav-link" aria-current="page">Bosh Sahifa</a>
+          <a href="imkoniyatlar.html" class="nav-link">Imkoniyatlar</a>
+          <a href="register.html" class="nav-link">Ro'yxatdan o'tish</a>
+          <a href="profile.html" class="nav-link">Profil</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1">
+      <section class="p-6 md:p-10">
+        <div class="mx-auto max-w-5xl space-y-10">
+          <div class="flex w-full flex-col gap-9 md:flex-row md:items-center">
+            <div data-aos="fade-right">
+              <span class="rounded-full border border-gray-600 px-3.5 py-1.5 text-sm text-brand-cyan">Fizika · Matematika · Testlar</span>
+              <div class="mt-5 max-w-lg space-y-4">
+                <h1 class="text-4xl font-extrabold leading-[1.08] text-white md:text-5xl">Fanni his qiling, <span class="text-brand-cyan">formulani emas</span></h1>
+                <p class="text-lg text-brand-gray">Darslar, formulalar va testlar bitta qulay platformada.</p>
+              </div>
+              <a href="register.html" class="btn-gradient mt-7">Boshlash</a>
+            </div>
+            <div class="flex min-h-[220px] w-full items-center justify-center rounded-3xl bg-snow bg-opacity-10 md:w-1/2" data-aos="zoom-in" data-aos-delay="200">
+              <p class="text-5xl font-extrabold">E = mc²</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <article class="card space-y-[18px]" data-aos="fade-up" data-aos-delay="0">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl text-2xl font-extrabold text-ink bg-brand-violet">F</div>
+              <div class="space-y-1.5">
+                <h3 class="text-xl font-extrabold">Fizika</h3>
+                <p class="text-sm text-brand-gray">Mexanika, elektr va optika.</p>
+              </div>
+            </article>
+            <article class="card space-y-[18px]" data-aos="fade-up" data-aos-delay="150">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl text-2xl font-extrabold text-ink bg-brand-cyan">∑</div>
+              <div class="space-y-1.5">
+                <h3 class="text-xl font-extrabold">Matematika</h3>
+                <p class="text-sm text-brand-gray">Algebra va geometriya.</p>
+              </div>
+            </article>
+            <article class="card space-y-[18px]" data-aos="fade-up" data-aos-delay="300">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl text-2xl font-extrabold text-ink bg-yellow-500">✓</div>
+              <div class="space-y-1.5">
+                <h3 class="text-xl font-extrabold">Testlar</h3>
+                <p class="text-sm text-brand-gray">Bilimingizni tekshiring.</p>
+              </div>
+            </article>
+          </div>
+          <div class="card flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left" data-aos="fade-up">
+            <div>
+              <h2 class="text-2xl font-extrabold">Bugun o'rganishni boshlang</h2>
+              <p class="text-brand-gray">Ro'yxatdan o'ting — barcha darslar bepul.</p>
+            </div>
+            <a href="register.html" class="btn-gradient">Ro'yxatdan o'tish</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative z-10 border-t border-gray-700 px-6 py-6 text-center text-sm text-brand-gray">
+      &copy; 2026 FizMat. Barcha huquqlar himoyalangan.
+    </footer>
+  </div>
+  <script src="./dist/aos/aos.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

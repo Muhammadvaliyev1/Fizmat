@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Свои стили можно добавлять ниже */
+@layer components {
+  .btn {
+    @apply rounded-lg px-5 py-2.5 font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-violet focus-visible:ring-offset-2;
+  }
+  .btn-primary {
+    @apply btn bg-brand-violet text-white hover:opacity-90;
+  }
+  .btn-secondary {
+    @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-100;
+  }
+  .top-spn {
+    @apply pointer-events-none absolute -top-[180px] -right-[120px] h-blob-lg w-blob-lg rounded-full bg-brand-violet opacity-28 blur-blob;
+  }
+  .down-spn {
+    @apply pointer-events-none absolute -bottom-[200px] -left-[140px] h-blob-md w-blob-md rounded-full bg-brand-cyan opacity-16 blur-blob;
+  }
+
+  /* Кнопка с градиентом (как в твоём hero) */
+  .btn-gradient {
+    @apply inline-block cursor-pointer rounded-3xl bg-gradient-to-r from-brand-violet to-brand-cyan px-7 py-3 font-extrabold text-ink transition hover:opacity-90;
+  }
+  /* Карточка в твоём стиле */
+  .card {
+    @apply rounded-3xl border border-gray-600 bg-snow bg-opacity-10 p-6;
+  }
+
+  /* Ссылки меню (капсула как во 2-м дизайне): не посещённая / посещённая / текущая */
+  .nav-link {
+    @apply rounded-full px-[18px] py-2.5 text-sm font-semibold transition;
+  }
+  .nav-link:link    { color: #9ec1ff; }   /* не посещённая — голубая */
+  .nav-link:visited { color: #cfa8ff; }   /* посещённая — сиреневая */
+  .nav-link:hover   { @apply bg-white/10; color: #fff; }
+  .nav-link[aria-current='page'] {        /* текущая — градиент */
+    @apply bg-gradient-to-r from-brand-violet to-brand-cyan;
+    color: #0b1020;
+  }
+
+  /* Поля формы */
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-brand-gray;
+  }
+  .input {
+    @apply w-full rounded-xl border border-gray-600 bg-snow bg-opacity-10 px-4 py-3 text-snow placeholder:text-gray-500 focus:border-brand-cyan focus:outline-none;
+    color-scheme: dark;
+  }
+  .input:invalid:not(:placeholder-shown) { border-color: #f87171; }   /* ошибка */
+  .input:valid:not(:placeholder-shown)   { border-color: #4ade80; }   /* верно */
+  .hint { @apply mt-1 text-xs text-gray-500; }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ro'yxatdan o'tish | FizMat</title>
+  <link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dist/aos/aos.css"/>
+  <link rel="stylesheet" href="./dist/output.css"/>
+</head>
+<body class="font-Manrope">
+  <div class="relative flex min-h-screen flex-col overflow-hidden bg-ink text-snow font-sans">
+    <div class="top-spn"></div>
+    <div class="down-spn"></div>
+
+    <header class="relative z-10 bg-transparent px-6 md:px-10">
+      <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between py-4">
+        <a href="index.html" class="flex items-center space-x-3">
+          <div class="h-9 w-9"><img class="h-full w-full object-cover" src="./img/logo.png" alt="logo"></div>
+          <p class="text-2xl font-extrabold text-white">FizMat</p>
+        </a>
+        <button id="menu-btn" type="button" aria-label="Menyu" aria-expanded="false" class="rounded-xl border border-white/10 bg-white/5 p-2.5 md:hidden">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#eef2ff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav id="menu" class="mt-3 hidden w-full flex-col gap-1 rounded-2xl border border-white/10 bg-white/5 p-1.5 md:mt-0 md:flex md:w-auto md:flex-row md:items-center md:rounded-full">
+          <a href="index.html" class="nav-link">Bosh Sahifa</a>
+          <a href="imkoniyatlar.html" class="nav-link">Imkoniyatlar</a>
+          <a href="register.html" class="nav-link" aria-current="page">Ro'yxatdan o'tish</a>
+          <a href="profile.html" class="nav-link">Profil</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1">
+      <section class="p-6 md:p-10">
+        <form action="profile.html" method="get" class="card mx-auto max-w-2xl space-y-5 p-6 md:p-10" data-aos="fade-up">
+          <div>
+            <h1 class="text-3xl font-extrabold text-white">Ro'yxatdan o'tish</h1>
+            <p class="mt-1 text-sm text-gray-500">* — majburiy maydonlar</p>
+          </div>
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+          <div>
+            <label for="ism" class="label">Ism *</label>
+            <input class="input" type="text" id="ism" name="ism" placeholder="Ismingiz" required minlength="2" autofocus>
+          </div>
+          <div>
+            <label for="familiya" class="label">Familiya *</label>
+            <input class="input" type="text" id="familiya" name="familiya" placeholder="Familiyangiz" required minlength="2">
+          </div>
+          <div>
+            <label for="email" class="label">Elektron manzil (e-mail) *</label>
+            <input class="input" type="email" id="email" name="email" placeholder="nom@example.com" required pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}" title="Masalan: nom@example.com">
+          </div>
+          <div>
+            <label for="tel" class="label">Telefon raqam *</label>
+            <input class="input" type="tel" id="tel" name="tel" placeholder="+998901234567" required pattern="\+998[0-9]{9}" title="Format: +998901234567">
+            <p class="hint">Format: +998901234567</p>
+          </div>
+          <div>
+            <label for="indeks" class="label">Pochta indeksi *</label>
+            <input class="input" type="text" id="indeks" name="indeks" placeholder="170100" required pattern="[0-9]{6}" inputmode="numeric" title="6 ta raqam">
+            <p class="hint">6 ta raqam</p>
+          </div>
+          <div>
+            <label for="sana" class="label">Tug'ilgan sana *</label>
+            <input class="input" type="date" id="sana" name="sana" placeholder="" required min="1960-01-01" max="2020-12-31">
+          </div>
+          <div>
+            <label for="sinf" class="label">Sinf (5–11) *</label>
+            <input class="input" type="number" id="sinf" name="sinf" placeholder="9" required min="5" max="11">
+          </div>
+          <div>
+            <label for="parol" class="label">Parol *</label>
+            <input class="input" type="password" id="parol" name="parol" placeholder="Kamida 6 belgi" required minlength="6">
+          </div>
+          <div>
+            <label for="fan" class="label">Yo'nalish</label>
+            <input class="input" type="text" id="fan" name="fan" placeholder="Tanlang yoki yozing" list="fanlar">
+          </div>
+          <div>
+            <label for="sayt" class="label">Shaxsiy sayt</label>
+            <input class="input" type="url" id="sayt" name="sayt" placeholder="https://example.com" >
+          </div>
+          </div>
+          <datalist id="fanlar"><option value="Fizika"><option value="Matematika"><option value="Fizika va matematika"></datalist>
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+            <div>
+              <label for="daraja" class="label">Bilim darajasi: <output id="daraja-out">5</output>/10</label>
+              <input type="range" id="daraja" name="daraja" min="1" max="10" value="5" class="w-full accent-brand-violet">
+            </div>
+            <div>
+              <label for="rang" class="label">Sevimli rang</label>
+              <input type="color" id="rang" name="rang" value="#7c5cff" class="h-11 w-full cursor-pointer rounded-xl border border-gray-600 bg-transparent p-1">
+            </div>
+          </div>
+          <button type="submit" class="btn-gradient w-full">Ro'yxatdan o'tish</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="relative z-10 border-t border-gray-700 px-6 py-6 text-center text-sm text-brand-gray">
+      &copy; 2026 FizMat. Barcha huquqlar himoyalangan.
+    </footer>
+  </div>
+  <script src="./dist/aos/aos.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

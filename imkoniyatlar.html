@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Imkoniyatlar | FizMat</title>
+  <link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dist/aos/aos.css"/>
+  <link rel="stylesheet" href="./dist/output.css"/>
+</head>
+<body class="font-Manrope">
+  <div class="relative flex min-h-screen flex-col overflow-hidden bg-ink text-snow font-sans">
+    <div class="top-spn"></div>
+    <div class="down-spn"></div>
+
+    <header class="relative z-10 bg-transparent px-6 md:px-10">
+      <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between py-4">
+        <a href="index.html" class="flex items-center space-x-3">
+          <div class="h-9 w-9"><img class="h-full w-full object-cover" src="./img/logo.png" alt="logo"></div>
+          <p class="text-2xl font-extrabold text-white">FizMat</p>
+        </a>
+        <button id="menu-btn" type="button" aria-label="Menyu" aria-expanded="false" class="rounded-xl border border-white/10 bg-white/5 p-2.5 md:hidden">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#eef2ff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav id="menu" class="mt-3 hidden w-full flex-col gap-1 rounded-2xl border border-white/10 bg-white/5 p-1.5 md:mt-0 md:flex md:w-auto md:flex-row md:items-center md:rounded-full">
+          <a href="index.html" class="nav-link">Bosh Sahifa</a>
+          <a href="imkoniyatlar.html" class="nav-link" aria-current="page">Imkoniyatlar</a>
+          <a href="register.html" class="nav-link">Ro'yxatdan o'tish</a>
+          <a href="profile.html" class="nav-link">Profil</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1">
+      <section class="p-6 md:p-10">
+        <div class="mx-auto max-w-5xl space-y-10">
+          <header data-aos="fade-up">
+            <h1 class="text-4xl font-extrabold text-white">Saytning imkoniyatlari</h1>
+            <p class="mt-2 text-lg text-brand-gray">Portalda mavjud asosiy bo'limlar. Yangilangan: <time datetime="2026-12-11">11-dekabr, 2026</time></p>
+          </header>
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+          <article class="card" data-aos="fade-up" data-aos-delay="0">
+            <figure>
+              <img src="./img/fizika.png" alt="Fizika darslari" class="w-full rounded-2xl">
+              <figcaption class="mt-2 text-xs text-gray-500">Fizika darslari</figcaption>
+            </figure>
+            <h3 class="mt-4 text-xl font-extrabold">Fizika darslari</h3>
+            <p class="mt-1 text-sm text-brand-gray">Nazariya, formulalar va masala yechish namunalari.</p>
+          </article>
+          <article class="card" data-aos="fade-up" data-aos-delay="150">
+            <figure>
+              <img src="./img/matematika.png" alt="Matematika darslari" class="w-full rounded-2xl">
+              <figcaption class="mt-2 text-xs text-gray-500">Matematika darslari</figcaption>
+            </figure>
+            <h3 class="mt-4 text-xl font-extrabold">Matematika darslari</h3>
+            <p class="mt-1 text-sm text-brand-gray">Qadamma-qadam tushuntirilgan mavzular.</p>
+          </article>
+          <article class="card" data-aos="fade-up" data-aos-delay="0">
+            <figure>
+              <img src="./img/testlar.png" alt="Online testlar" class="w-full rounded-2xl">
+              <figcaption class="mt-2 text-xs text-gray-500">Online testlar</figcaption>
+            </figure>
+            <h3 class="mt-4 text-xl font-extrabold">Online testlar</h3>
+            <p class="mt-1 text-sm text-brand-gray">Bilimingizni tekshiring, natijani <mark class='rounded bg-brand-cyan px-1 text-ink'>darhol</mark> ko'ring.</p>
+          </article>
+          <article class="card" data-aos="fade-up" data-aos-delay="150">
+            <figure>
+              <img src="./img/video.png" alt="Video darslar" class="w-full rounded-2xl">
+              <figcaption class="mt-2 text-xs text-gray-500">Video darslar</figcaption>
+            </figure>
+            <h3 class="mt-4 text-xl font-extrabold">Video darslar</h3>
+            <p class="mt-1 text-sm text-brand-gray">Murakkab mavzular video orqali tushuntiriladi.</p>
+          </article>
+          </div>
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <aside class="card" data-aos="fade-up">
+              <h3 class="font-extrabold">Sizning natijangiz</h3>
+              <p class="mt-3 text-sm text-brand-gray">Testlar: <meter value="7" min="0" max="10" class="align-middle">7/10</meter></p>
+              <p class="mt-2 text-sm text-brand-gray">Kurs: <progress value="70" max="100" class="align-middle">70%</progress></p>
+            </aside>
+            <section class="card md:col-span-2" data-aos="fade-up" data-aos-delay="150">
+              <h3 class="font-extrabold">Ko'p so'raladigan savollar</h3>
+              <details class="mt-3 text-sm text-brand-gray"><summary class="cursor-pointer text-snow">Saytdan foydalanish pulmi?</summary><p class="mt-1">Yo'q, barcha materiallar bepul.</p></details>
+              <details class="mt-2 text-sm text-brand-gray"><summary class="cursor-pointer text-snow">Test natijalari saqlanadimi?</summary><p class="mt-1">Ha, profilingizda ko'rinadi.</p></details>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative z-10 border-t border-gray-700 px-6 py-6 text-center text-sm text-brand-gray">
+      &copy; 2026 FizMat. Barcha huquqlar himoyalangan.
+    </footer>
+  </div>
+  <script src="./dist/aos/aos.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

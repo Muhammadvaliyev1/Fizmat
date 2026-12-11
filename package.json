@@ -1,0 +1,20 @@
+{
+  "name": "tailwind-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FizMat — сайт по физике и математике (Tailwind CSS + AOS)",
+  "scripts": {
+    "copy:aos": "node scripts/copy-aos.js",
+    "postinstall": "npm run copy:aos",
+    "dev": "npm run copy:aos && tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "npm run copy:aos && tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "dependencies": {
+    "aos": "^2.3.4"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}
